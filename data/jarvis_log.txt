@@ -1,0 +1,195 @@
+[2026-05-27 13:16:37] JARVIS (Jarvis): Sistema completo carregado com sucesso!
+Gemini + Groq + Telegram Bot ativo.
+Pode falar comigo aqui ou pelo Telegram.
+[2026-05-27 13:17:10] COMANDO: ola
+[2026-05-27 13:18:02] COMANDO: preciso que vc teste a outra ia
+[2026-05-27 13:18:29] COMANDO: perfeito preciso que abra o cmd
+[2026-05-27 13:19:02] JARVIS (Você): oi
+[2026-05-27 13:19:02] COMANDO: oi
+[2026-05-27 13:19:04] JARVIS (Llama 3.3 70B (Groq)): Olá! É um prazer conhecê-lo! Estou aqui para ajudar com qualquer coisa que você precise. Como posso ajudá-lo hoje? Você tem alguma pergunta, precisa de informações ou apenas quer bater papo? Estou à disposição!
+[2026-05-27 13:19:21] JARVIS (Você): me envie uma mensagem no telegram
+[2026-05-27 13:19:21] COMANDO: me envie uma mensagem no telegram
+[2026-05-27 13:19:22] JARVIS (Llama 3.3 70B (Groq)): Lamento, mas não posso enviar mensagens diretamente pelo Telegram ou qualquer outra plataforma de mensagens. No entanto, posso ajudá-lo a redigir uma mensagem que você possa enviar por conta própria.
+
+Para isso, você precisaria me fornecer alguns detalhes:
+
+1. **Destinatário**: Para quem você gostaria de enviar a mensagem? (Nome ou apelido)
+2. **Conteúdo**: O que você gostaria de dizer na mensagem
+[2026-05-27 13:21:33] COMANDO: ola
+[2026-05-27 13:21:33] COMANDO: teste
+[2026-05-27 13:21:45] COMANDO: ola
+[2026-05-27 13:23:20] COMANDO: tudo bem?
+[2026-05-27 13:24:12] COMANDO: oi
+[2026-05-27 13:24:38] COMANDO: consegue me fornecer um codigo em c
+[2026-05-27 14:12:36] COMANDO: oo
+[2026-05-27 14:12:57] COMANDO: ola
+[2026-05-27 14:13:02] COMANDO: ola
+[2026-05-27 14:13:04] COMANDO: ola
+[2026-05-27 14:14:45] COMANDO: ola
+[2026-05-27 14:23:47] Gemini falhou: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 11.697818076s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 11
+}
+]
+[2026-05-27 14:24:07] Gemini falhou: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 51.617765393s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 51
+}
+]
+[2026-05-27 14:25:45] Gemini falhou: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 13.554568744s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 13
+}
+]
+[2026-05-27 14:32:13] Gemini falhou: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 46.177503071s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 46
+}
+]
+[2026-05-27 14:32:16] Together.ai falhou: Error code: 404 - {'id': 'oknwpeK-2kFHot-a026c20a3cb4f2b4', 'error': {'message': 'Unable to access model meta-llama/Llama-3.1-8B-Instruct-Turbo. Please visit https://api.together.ai/models to view the list of supported models.', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_available'}}
+[2026-05-27 14:32:23] Gemini falhou: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 36.349429347s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 36
+}
+]
+[2026-05-27 14:32:24] Together.ai falhou: Error code: 404 - {'id': 'oknws6t-2kFHot-a026c23f3ff1f17d', 'error': {'message': 'Unable to access model meta-llama/Llama-3.1-8B-Instruct-Turbo. Please visit https://api.together.ai/models to view the list of supported models.', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_available'}}
+[2026-05-27 14:33:34] Groq falhou: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[2026-05-27 14:33:35] DeepSeek falhou: Error code: 402 - {'error': {'message': 'Insufficient Balance', 'type': 'unknown_error', 'param': None, 'code': 'invalid_request_error'}}
+[2026-05-27 14:33:35] Gemini falhou: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 23.837787503s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 23
+}
+]
+[2026-05-27 14:33:44] Groq falhou: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[2026-05-27 14:33:45] DeepSeek falhou: Error code: 402 - {'error': {'message': 'Insufficient Balance', 'type': 'unknown_error', 'param': None, 'code': 'invalid_request_error'}}
+[2026-05-27 14:33:45] Gemini falhou: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 13.964192856s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 13
+}
+]
