@@ -1,8 +1,5 @@
-from os import close
-from struct import pack
+import os
 import pandas as pd
-import pyautogui as ptg
-import numpy
 import customtkinter as ctk
 import tkinter
 from tkinter import messagebox
@@ -33,7 +30,7 @@ id_user.pack(pady=10)
 def savedados():
     tradutor = GoogleTranslator(source="auto", target="pt")
     traducao = tradutor.translate(msg_ult.get())
-    language = single_detection(msg_ult.get(), api_key="8004ed31b3e275788568e01e161ae3fa")
+    language = single_detection(msg_ult.get(), api_key=os.environ.get("DEEP_TRANSLATOR_API_KEY"))
     print(f"this languages is {language}")
 
     planilha = op.load_workbook("clientes.xlsx")# criar uma planilha para armazenar valores
