@@ -6,6 +6,12 @@ import threading
 from datetime import datetime
 from scapy.all import ARP, Ether, srp
 import tkinter as tk
+
+# Validacao de configuracao
+if not os.environ.get("TELEGRAM_BOT_TOKEN"):
+    print("AVISO: TELEGRAM_BOT_TOKEN nao configurado - notificacoes desabilitadas")
+if not os.environ.get("TELEGRAM_CHAT_ID"):
+    print("AVISO: TELEGRAM_CHAT_ID nao configurado - notificacoes desabilitadas")
 from tkinter import ttk, messagebox, scrolledtext
 
 # ================== CONFIGURAÇÕES ==================
@@ -19,8 +25,8 @@ DISPOSITIVOS_IMPORTANTES = {
     # Adicione mais dispositivos aqui
 }
 
-TELEGRAM_TOKEN = "SEU_TOKEN_AQUI"
-TELEGRAM_CHAT_ID = "SEU_CHAT_ID_AQUI"
+TELEGRAM_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN")
+TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID")
 
 INTERVALO_SCAN = 15
 ARQUIVO_CONHECIDOS = "dispositivos_conhecidos.txt"
