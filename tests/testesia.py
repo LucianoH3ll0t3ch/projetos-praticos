@@ -1,8 +1,13 @@
+import os
 import google.generativeai as genai
-#teste para conexao da api do chatgpt 2023
-genai.configure(api_key="AIzaSyBt9hbr42sWnQ8ITqrjuHUnyJkIUrtGl34")
+# Teste de conexao API Gemini
+api_key = os.environ.get("GEMINI_API_KEY")
+if not api_key:
+    print("ERRO: GEMINI_API_KEY nao configurada nas variaveis de ambiente")
+    exit(1)
+genai.configure(api_key=api_key)
 
-model = genai.GenerativeModel('gemini-2.5-flash')
+model = genai.GenerativeModel("gemini-1.5-flash")
 
-response = model.generate_content("Olá, quem é você?")
+response = model.generate_content("Ola, quem e voce?")
 print(response.text)
