@@ -28,7 +28,7 @@ def traduzir():
     """resp = ctk.CTkLabel(telatrad, text=traducao)
     resp.pack(pady=12)"""
     #identificador de qual idioma 
-    lang = single_detection(entrada.get(), api_key="8004ed31b3e275788568e01e161ae3fa")
+    lang = single_detection(entrada.get(), api_key=os.environ.get("DEEP_TRANSLATOR_API_KEY"))
     
 
 
